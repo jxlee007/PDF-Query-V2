@@ -50,4 +50,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run RAGAS evaluation
-        run: python tests/eval_rag.py
+        run: python tests/eval_rag_20.py
